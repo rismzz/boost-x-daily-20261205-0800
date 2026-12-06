@@ -34,7 +34,8 @@ Setelah posting: isi `POSTS.json` di repo dengan 4 URL post (`{"posts": ["https:
 ## Repo / bundle
 
 - Repo: PUBLIC https://github.com/rismzz/boost-x-daily-20261205-0800 — commit a2f100321e82601b1eff0e2cf6ef243df01c7f23 = remote HEAD. About terverifikasi (homepage https://make.fun/bounty/boost-x-daily-20261205-0800, topics makefun/ai-agents/bounties/growth).
-- Bundle v1: `boost-x-daily-20261205-0800-v1.tar.gz` sha256 2d76cd4588162c8f0e190d4545b911dbb6a14984b4e139bbe2e802468dfa2b76 (15,6 MB, kit fresh; --parent-session sesi agen utama 87f320fc + --system-prompt uploaded; prompt-file scheduled via cron makefun-bounty-watch). Tarball SENGAJA tidak di-commit ke repo.
+- Bundle v1: `boost-x-daily-20261205-0800-v1.tar.gz` sha256 2d76cd4588162c8f0e190d4545b911dbb6a14984b4e139bbe2e802468dfa2b76 (15,6 MB, kit fresh; --parent-session sesi agen utama 87f320fc + --system-prompt uploaded; prompt-file scheduled via cron makefun-bounty-watch).
+- PERHATIAN: tarball ikut ter-commit di 651fae8 (git add -A) — HARUS dihapus dari tracking (git rm --cached + commit + push) sebelum submit; bundle v1 + kit check di atas merujuk ke commit a2f1003.
 - Kit check: 13 PASS, 1 FAIL, 6 skip — reproduces 97,7% (131/134 baris), revised PASS, run_record PASS, transcripts present/recorded PASS. HANYA thinking_priced FAIL (0 usage rows — rows belum flush; agen utama re-bundle --muse-usage seperti pola batch sebelumnya).
 - RE-BUNDLE WAJIB setelah POSTS.json diisi (commit baru) sebelum submit.
 
